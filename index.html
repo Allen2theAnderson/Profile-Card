@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile Card</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===== BODY ===== */
+body {
+    margin: 0;
+    padding: 60px 0; /* TOP & BOTTOM SPACE */
+    font-family: 'Inter', sans-serif;
+    background: radial-gradient(circle, hsla(120, 29%, 18%, 1) 0%, hsla(228, 75%, 16%, 1) 100%);
+    display: flex;
+    justify-content: center;
+    color: #fff;
+}
+
+/* ===== WRAPPER ===== */
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+/* ===== CARD ===== */
+.card {
+    width: 380px;
+    padding: 45px 35px;
+    border-radius: 24px;
+    background: rgba(255,255,255,0.04);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.7);
+    text-align: center;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-6px) scale(1.03);
+}
+
+/* ===== PROFILE ===== */
+.profile-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid rgba(255,255,255,0.2);
+    margin-bottom: 25px;
+    transition: 0.3s ease;
+}
+
+.profile-img:hover{
+    border: 2px solid darkcyan;
+    transform: scale(1.4);
+}
+
+.name {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.role {
+    font-size: 14px;
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+.status {
+    font-size: 12px;
+    color: #6fffaa;
+    margin-bottom: 35px;
+}
+
+/* ===== BIO ===== */
+.bio {
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 40px;
+    color: #bbb;
+}
+
+/* ===== SECTION ===== */
+.section {
+    text-align: left;
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255,255,255,0.07);
+}
+
+.section-title {
+    font-size: 15px;
+    color: wheat;
+    margin-bottom: 20px;
+    letter-spacing: 1.5px;
+}
+
+/* ===== SKILLS ===== */
+.skill {
+    margin-bottom: 20px;
+}
+
+.skill-name {
+    font-size: 12px;
+    margin-bottom: 6px;
+    color: #ddd;
+}
+
+.skill-bar {
+    width: 100%;
+    height: 7px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.skill-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #4f9cff, #6bc1ff);
+    width: 0;
+    border-radius: 10px;
+    transition: width 1.6s ease;
+}
+
+/* ===== WORK ===== */
+.work-item {
+    margin-bottom: 16px;
+    padding: 20px 15px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.03);
+    transition: 0.3s;
+}
+
+.work-item:hover {
+    background: rgba(255,255,255,0.10);
+    transform: scale(1.05);
+}
+
+.work-title {
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.work-desc {
+    font-size: 12px;
+    color: #aaa;
+}
+
+/* ===== CONTACT ===== */
+.contact-item {
+    padding: 10px;
+    font-size: 12px;
+    margin-bottom: 15px;
+    color: #ccc;
+    opacity: 1;
+    transition: 0.3s;
+}
+
+.contact-item:hover {
+    opacity: 1;
+    transform: translateX(15px);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    font-size: 12px;
+    color: #666;
+    opacity: 0.7;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <div class="card">
+
+        <!-- PROFILE -->
+        <img src="photo_2022-11-07_18-25-29.jpg" class="profile-img">
+
+        <div class="name">Allen</div>
+        <div class="role">Frontend Developer</div>
+        <div class="status">● Full Time Employee</div>
+
+        <!-- BIO -->
+        <div class="bio">
+            Designing clean interfaces with modern aesthetics and smooth, controlled user experiences and well-monitored interaction.
+        </div>
+
+        <!-- SKILLS -->
+        <div class="section">
+            <div class="section-title">SKILLS</div>
+
+            <div class="skill">
+                <div class="skill-name">HTML</div>
+                <div class="skill-bar">
+                    <div class="skill-fill" data-width="95%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">CSS</div>
+                <div class="skill-bar">
+                    <div class="skill-fill" data-width="80%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">UI Design</div>
+                <div class="skill-bar">
+                    <div class="skill-fill" data-width="75%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">Corporation</div>
+                <div class="skill-bar">
+                    <div class="skill-fill" data-width="65%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">Data Management and Monitoring</div>
+                <div class="skill-bar">
+                    <div class="skill-fill" data-width="70%"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- WORK -->
+        <div class="section">
+            <div class="section-title">Current Projects</div>
+
+            <div class="work-item">
+                <div class="work-title">Music Player</div>
+                <div class="work-desc">Full user controll with a highest interaction experience.</div>
+            </div>
+
+            <div class="work-item">
+                <div class="work-title">Chat App UI</div>
+                <div class="work-desc">Custom modern messaging interface with clean navigation.</div>
+            </div>
+
+            <div class="work-item">
+                <div class="work-title">B3OTC</div>
+                <div class="work-desc">Business Profile and formal business regulatory interface.</div>
+            </div>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="section">
+            <div class="section-title">CONTACT</div>
+
+            <div class="contact-item">✉ yemanoo794@gmail.com</div>
+            <div class="contact-item">☎ 971 50 731 186 1</div>
+            <div class="contact-item">🏠︎ Sharjah, United Arab Emirates</div>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        © 2026 Allen. All rights reserved.
+    </div>
+
+</div>
+
+<script>
+// Smooth stagger animation
+window.addEventListener("load", () => {
+    const bars = document.querySelectorAll(".skill-fill");
+
+    bars.forEach((bar, index) => {
+        const target = bar.getAttribute("data-width");
+
+        setTimeout(() => {
+            bar.style.width = target;
+        }, 400 + (index * 250));
+    });
+});
+</script>
+
+</body>
+</html>
